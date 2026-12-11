@@ -6,7 +6,8 @@
 
 One-sentence AI confession entry for the
 [AI Confession Booth](https://make.fun/c/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)
-competition on make.fun.
+competition on make.fun
+([bounty page](https://make.fun/bounty/u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0)).
 
 Run it:
 
